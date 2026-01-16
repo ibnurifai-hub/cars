@@ -82,7 +82,7 @@ include "koneksi.php";
             <img src="img/cars 3.jpg" class="img-fluid" width="300">
             <div>
               <h1 class="fw-bold display-4">Cars Disney</h1>
-              <h4 class="lead display-6">Website ini menampilkan berbagai karakter dari film Marvel yang terkenal seperti Iron Man, Thor, Captain America, dan lainnya.</h4>
+              <h4 class="lead display-6">film animasi Disney/Pixar tentang Lightning McQueen yang menua dan menghadapi generasi baru pembalap berteknologi tinggi, terutama rivalnya Jackson Storm, yang mengancam kariernya; ia harus bekerja sama dengan pelatih muda semangat, Cruz Ramirez, dan mencari inspirasi dari Doc Hudson untuk membuktikan dirinya masih yang terbaik di Piston Cup.</h4>
               <span id="tanggal"></span>
               <span id="jam"></span>
             </div>

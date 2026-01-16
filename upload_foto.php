@@ -18,7 +18,7 @@ function upload_foto($File){
 
 	// Check file size
 	if ($FileSize > 500000) {
-		$message .= "Sorry, your file is too large, max 500KB. ";
+		$message .= "Sorry, your file is too large, max 5kb. ";
 		$uploadOk = 0;
 	}
 
